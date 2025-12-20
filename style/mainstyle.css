@@ -38,6 +38,27 @@ img {
   width: 100%;
 }
 
+/*groups classes*/
+.Work{
+  background-color: #F3E8FF;
+  color: #A607DB;
+}
+.School{
+   background-color: #FEF3C6;
+   color: #BB4D00;
+}
+.Family{
+   background-color: #DBEAFE;
+   color: #3447E6;
+}
+.Friends{
+   background-color: #DBFCE7;
+   color: #008236;
+}
+.Other{
+   background-color: #F3F4F6;
+   color: #364153;
+}
 
 /*navbar*/
 header nav .d-flex .content h2 {

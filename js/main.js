@@ -173,7 +173,8 @@ function viewContacts(searchedList) {
                     <span>${list[i].address}</span>
                   </div>
 
-                  <span class="p-1 small rounded-3">${list[i].group}</span>
+                  <span class="p-1 small ${list[i].group} rounded-3">${list[i].group}</span>
+                  
                   <span class="${list[i].isemergency ? '' : 'd-none'} p-1 small rounded-3 p-1" style="background-color:#FFF1F2; color:red">
                     <i class="fa-solid fa-heart-pulse"></i> Emergencies
                   </span>
@@ -514,6 +515,7 @@ editbtnEle.addEventListener('click', function () {
 viewContacts();
 ViewFavourites();
 ViewEmergencies();
+
 /*validation*/
 function productNameValidation() {
   var regex = /^[A-Z][a-z]{3,7}$/;
